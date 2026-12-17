@@ -145,11 +145,7 @@ h2 {
   color: red;
 }
 
-.container {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-}
+
 
 .footer {
   background: #F6F6F8;
