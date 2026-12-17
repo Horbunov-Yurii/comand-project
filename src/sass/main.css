@@ -74,8 +74,71 @@ h2 {
   color: red;
 }
 
-h2 {
-  color: red;
+.form {
+  margin-top: 67px;
+  margin-bottom: 67px;
+  text-align: center;
+}
+.form__about {
+  margin-top: 20px;
+  color: var(--grey, #999);
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 158.47%;
+  margin-bottom: 30px;
+}
+.form__title {
+  color: #000;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.form__input {
+  color: var(--grey, #999);
+  font-family: Montserrat;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 158.47%;
+  padding-top: 15px;
+  padding-bottom: 13px;
+  padding-right: 149px;
+  padding-left: 33px;
+  border-radius: 30px;
+  border: none;
+  background: #FFF;
+  box-shadow: 0 0 10px 0 rgba(111, 111, 111, 0.25);
+  border-radius: 30px 0px 0px 30px;
+}
+.form__btn {
+  padding: 15px 30px;
+  border-radius: 0px 30px 30px 0px;
+  background: var(--Accent, #4985FF);
+  color: #FFF;
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  cursor: pointer;
+}
+.form__spam {
+  color: var(--grey, #999);
+  text-align: center;
+  font-family: Montserrat;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 158.47%;
+  margin-top: 35px;
 }
 
 h2 {
