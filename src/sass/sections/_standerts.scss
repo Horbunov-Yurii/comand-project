@@ -1,3 +1,81 @@
-h2{
-    color: red;
+.standards {
+  padding: 100px 0 70px;
+  background-color: #f6f6f8;
+}
+
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.standards__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 90px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.standards__text {
+  max-width: 489px;
+}
+
+.standards__title {
+  font-size: 36px;
+  line-height: 1.46;
+  color: #323232;
+  margin: 0 0 25px;
+}
+
+.standards__desc {
+  font-size: 16px;
+  line-height: 1.58;
+  color: #999999;
+  margin: 0 0 30px;
+}
+
+.standards__link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #4985ff;
+  text-decoration: underline;
+}
+
+.standards__image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 30px;
+}
+
+.standards__stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  list-style: none;
+  padding: 70px 0 0;
+  margin: 0;
+}
+
+.stat-item__number {
+  display: block;
+  font-size: 36px;
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.stat-item__label {
+  font-size: 16px;
+  color: #999999;
+  margin: 0;
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 768px) {
+  .standards__content {
+    flex-direction: column;
+    text-align: center;
+  }
 }
